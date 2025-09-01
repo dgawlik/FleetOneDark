@@ -1,0 +1,25 @@
+{
+  "name": "fleetonedark",
+  "displayName": "FleetOneDark",
+  "description": "Idea Fleet Inspired Theme",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.103.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "FleetOneDark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/FleetOneDark-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:dgawlik/FleetOneDark.git"
+  }
+}
